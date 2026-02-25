@@ -1,0 +1,47 @@
+.piece1{
+  transform-origin: 50% 50%;
+  transform-box: fill-box;
+  animation-name: tourne;
+  animation-duration: 4s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  animation-direction: reverse;
+}
+
+.piece2{
+  transform-origin: 50% 50%;
+  transform-box: fill-box;
+  animation-name: tourne;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+  animation-direction: normal;
+}
+
+.piece3{
+  transform-origin: 50% 50%;
+  transform-box: fill-box;
+  animation-name: tourne;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-direction: reverse;
+  animation-timing-function: ease;
+}
+
+@keyframes tourne {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes tourne2 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
