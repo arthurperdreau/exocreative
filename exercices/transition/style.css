@@ -1,0 +1,23 @@
+
+.boites{
+    transition: background-color 1s ease-in,
+
+    color 1s ease;
+}
+
+.boites:hover::after{
+    cursor: pointer;
+    background-color: pink;
+    position: absolute;
+    width: max-content;
+    height: max-content;
+
+}
+
+.boites::after{
+    content: "";
+
+    background-color: green;
+    position: relative;
+    transition: all 1s ease;
+}
